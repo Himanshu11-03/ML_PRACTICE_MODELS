@@ -40,4 +40,4 @@ Due to internship time constraints, some projects are partially completed and ma
 * Data-Driven Decision Making
 * Visualization and Reporting
 
-This repository reflects my continuous learning journey in Data Science, Machine Learning, and Artificial Intelligence.
+This repository reflects my continuous learning journey in Data Science, Machine Learning, and Artificial Intelligence..
